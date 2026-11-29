@@ -2761,3 +2761,265 @@ footer {
 .light-mode .sphere-icon img[alt="GitHub"] {
     filter: none;
 }
+
+/* Contact Section & Web3Forms */
+.contact-section-container {
+    width: 100%;
+    padding: 80px 0 150px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-section {
+    width: 90%;
+    max-width: 1300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-wrapper {
+    width: 100%;
+    margin-top: 45px;
+    display: grid;
+    grid-template-columns: 1fr 1.45fr;
+    gap: 32px;
+    align-items: stretch;
+}
+
+.contact-info-card,
+.contact-form-card {
+    background: linear-gradient(to bottom right, rgba(26, 26, 41, 0.85), rgba(17, 17, 27, 0.72));
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(15, 98, 254, 0.22);
+    border-radius: 20px;
+    padding: 36px;
+}
+
+.contact-info-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+}
+
+.contact-badge {
+    width: fit-content;
+    font-family: 'Fira Code', monospace;
+    font-size: 1.15rem;
+    letter-spacing: 1.2px;
+    color: var(--color-light-purple);
+    background: rgba(0, 242, 254, 0.08);
+    border: 1px solid rgba(0, 242, 254, 0.28);
+    padding: 6px 14px;
+    border-radius: 999px;
+}
+
+.contact-title {
+    font-size: 2.6rem;
+    line-height: 1.25;
+    color: var(--color-white);
+}
+
+.contact-subtitle {
+    font-size: 1.55rem;
+    line-height: 1.65;
+    color: var(--color-gray);
+}
+
+.contact-details-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 10px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.contact-detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.contact-detail-label {
+    font-family: 'Fira Code', monospace;
+    font-size: 1.1rem;
+    letter-spacing: 1.4px;
+    color: var(--color-light-purple);
+}
+
+.contact-detail-value {
+    font-size: 1.55rem;
+    color: var(--color-white);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a.contact-detail-value:hover {
+    color: var(--color-light-purple);
+}
+
+.contact-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group-full {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-family: 'Fira Code', monospace;
+    font-size: 1.3rem;
+    color: var(--color-ddd-color);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    background: rgba(11, 11, 20, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    padding: 13px 16px;
+    font-size: 1.5rem;
+    font-family: inherit;
+    color: var(--color-white);
+    outline: none;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    -webkit-user-select: text;
+    -moz-user-select: text;
+    -ms-user-select: text;
+    user-select: text;
+}
+
+.form-group select option {
+    background-color: #11111b;
+    color: #fff;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(196, 196, 196, 0.55);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--color-light-purple);
+    box-shadow: 0 0 0 3px rgba(0, 242, 254, 0.14);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-form-actions {
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.contact-submit-btn {
+    padding: 13px 28px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--color-purple), var(--color-light-blue));
+    color: var(--color-white);
+    font-family: 'Fira Code', monospace;
+    font-size: 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+    box-shadow: 0 6px 20px rgba(15, 98, 254, 0.35);
+}
+
+.contact-submit-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 26px rgba(0, 242, 254, 0.3);
+}
+
+.contact-submit-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.contact-status {
+    font-size: 1.4rem;
+    line-height: 1.4;
+}
+
+.contact-status.success {
+    color: #4ade80;
+}
+
+.contact-status.error {
+    color: #f87171;
+}
+
+/* Light mode support for Contact section */
+.light-mode .contact-info-card,
+.light-mode .contact-form-card {
+    background: rgba(255, 255, 255, 0.88);
+    border-color: rgba(15, 98, 254, 0.25);
+}
+
+.light-mode .contact-title,
+.light-mode .contact-detail-value,
+.light-mode .form-group label {
+    color: #11111b;
+}
+
+.light-mode .contact-subtitle {
+    color: #4b5563;
+}
+
+.light-mode .form-group input,
+.light-mode .form-group select,
+.light-mode .form-group textarea {
+    background: #f8fafc;
+    border-color: rgba(17, 17, 27, 0.18);
+    color: #11111b;
+}
+
+.light-mode .form-group select option {
+    background-color: #ffffff;
+    color: #11111b;
+}
+
+@media screen and (max-width: 960px) {
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .contact-section-container {
+        padding: 60px 0 100px 0;
+    }
+
+    .contact-info-card,
+    .contact-form-card {
+        padding: 24px 20px;
+    }
+
+    .contact-form-grid {
+        grid-template-columns: 1fr;
+    }
+}
