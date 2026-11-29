@@ -72,7 +72,7 @@
     <div class="navbar" id="navbar">
       <div class="hey">Hey!</div>
       <div class="logo" tabindex="0" aria-label="abdul bahad logo">
-        Abdul
+        Abdul Bahad
       </div>
       <div class="navbar-tabs" id="navbar-tabs">
         <ul class="navbar-tabs-ul">
@@ -1159,7 +1159,7 @@
 
           <form class="contact-form-card" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
             <!-- Get your free Access Key at https://web3forms.com/ for abdulbahad.dev@gmail.com -->
-            <input type="hidden" name="access_key" id="web3AccessKey" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+            <input type="hidden" name="access_key" id="web3AccessKey" value="c09ffafd-8cf8-48cf-aa24-91d987066951" />
             <input type="hidden" name="subject" id="web3Subject" value="Portfolio Inquiry - Abdul Bahad" />
             <input type="hidden" name="from_name" value="Abdul Bahad Portfolio" />
             <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
@@ -1276,6 +1276,109 @@
     </div>
   </footer>
   <!-- footer ends here -->
+
+  <!-- Floating Call (Left) & WhatsApp (Right) Buttons -->
+  <a href="tel:+919360157880" class="floating-action-wrap floating-left" aria-label="Call Abdul Bahad">
+    <span class="floating-circle floating-call-circle">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path
+          d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z" />
+      </svg>
+    </span>
+    <span class="floating-pill-label">Call Me</span>
+  </a>
+
+  <div class="floating-action-wrap floating-right">
+    <span class="floating-pill-label" id="whatsappPillLabel">Chat With Me</span>
+    <button type="button" class="floating-circle floating-whatsapp-circle" id="floatingWhatsappBtn"
+      aria-label="Open WhatsApp chat">
+      <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+        <path
+          d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.55 1.74 6.53L3 29l6.65-1.7A12.94 12.94 0 0016 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm7.54 18.23c-.32.9-1.85 1.72-2.57 1.83-.66.1-1.5.14-2.42-.15-.56-.18-1.28-.42-2.2-.82-3.87-1.67-6.4-5.58-6.6-5.84-.19-.26-1.57-2.09-1.57-3.99s1-2.83 1.35-3.22c.36-.39.78-.48 1.04-.48h.75c.24 0 .56-.09.88.67.32.78 1.1 2.68 1.2 2.88.1.19.16.42.03.68-.13.26-.19.42-.39.65-.19.23-.41.51-.58.68-.2.2-.4.41-.17.81.23.39 1.02 1.68 2.19 2.72 1.51 1.34 2.78 1.76 3.17 1.96.39.19.62.16.85-.1.23-.26.98-1.14 1.24-1.53.26-.39.52-.32.88-.19.36.13 2.27 1.07 2.66 1.27.39.19.65.29.75.45.1.16.1.94-.22 1.84z" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- WhatsApp Support Chat Popup -->
+  <div class="whatsapp-chat-popup" id="whatsappChatPopup" aria-hidden="true">
+    <div class="wa-popup-header">
+      <div class="wa-header-user">
+        <img src="src/avatar/bahad_avatar.png" alt="Abdul Bahad" class="wa-header-avatar" />
+        <div>
+          <div class="wa-header-name">Abdul Bahad</div>
+          <div class="wa-header-status"><span class="wa-online-dot"></span> Online</div>
+        </div>
+      </div>
+      <button type="button" class="wa-close-btn" id="waCloseBtn" aria-label="Close WhatsApp chat">&times;</button>
+    </div>
+    <div class="wa-popup-body">
+      <div class="wa-welcome-bubble">
+        👋 Welcome! Looking to hire or discuss a project? How can I help you today?
+        <span class="wa-time">Just now</span>
+      </div>
+      <div class="wa-quick-options">
+        <button type="button" class="wa-option-btn"
+          data-wa-msg="Hi Abdul Bahad, I'd like to schedule an interview for a Developer role.">
+          Schedule an Interview
+        </button>
+        <button type="button" class="wa-option-btn"
+          data-wa-msg="Hi Abdul Bahad, I'd like to discuss a freelance web project.">
+          Discuss Freelance Project
+        </button>
+        <button type="button" class="wa-option-btn"
+          data-wa-msg="Hi Abdul Bahad, I'd like to connect regarding a Full-Time / Contract opportunity.">
+          Full-Time / Contract Role
+        </button>
+      </div>
+    </div>
+    <form class="wa-popup-footer" id="waCustomForm">
+      <input type="text" id="waCustomInput" placeholder="Type your message..." autocomplete="off" />
+      <button type="submit" class="wa-send-btn" aria-label="Send WhatsApp message">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
+        </svg>
+      </button>
+    </form>
+  </div>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile bottom navigation">
+    <a href="#home" class="mbn-item active" data-section="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z" />
+      </svg>
+      <span>HOME</span>
+    </a>
+    <a href="#about" class="mbn-item" data-section="about">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="12" cy="8" r="4" />
+        <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6" />
+      </svg>
+      <span>ABOUT</span>
+    </a>
+    <a href="#skills" class="mbn-item" data-section="skills">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" />
+      </svg>
+      <span>SKILLS</span>
+    </a>
+    <a href="#projects" class="mbn-item" data-section="projects">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1" />
+        <rect x="14" y="3" width="7" height="7" rx="1" />
+        <rect x="3" y="14" width="7" height="7" rx="1" />
+        <rect x="14" y="14" width="7" height="7" rx="1" />
+      </svg>
+      <span>PROJECTS</span>
+    </a>
+    <a href="#contact" class="mbn-item" data-section="contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M4 6h16a1 1 0 011 1v10a1 1 0 01-1 1H4a1 1 0 01-1-1V7a1 1 0 011-1z" />
+        <path d="M3 7l9 6 9-6" />
+      </svg>
+      <span>CONTACT</span>
+    </a>
+  </nav>
 
   <script src="main.js"></script>
 
@@ -1402,6 +1505,80 @@
         }
       });
     }
+  </script>
+  <script>
+    // WhatsApp Chat Popup & Mobile Bottom Nav Active State
+    (function () {
+      const waNumber = '919360157880';
+      const waBtn = document.getElementById('floatingWhatsappBtn');
+      const waLabel = document.getElementById('whatsappPillLabel');
+      const waPopup = document.getElementById('whatsappChatPopup');
+      const waClose = document.getElementById('waCloseBtn');
+      const waForm = document.getElementById('waCustomForm');
+      const waInput = document.getElementById('waCustomInput');
+
+      function toggleWaPopup(forceOpen) {
+        if (!waPopup) return;
+        const willOpen = typeof forceOpen === 'boolean' ? forceOpen : !waPopup.classList.contains('open');
+        waPopup.classList.toggle('open', willOpen);
+        waPopup.setAttribute('aria-hidden', String(!willOpen));
+        if (willOpen && waInput) {
+          setTimeout(() => waInput.focus(), 180);
+        }
+      }
+
+      function openWhatsAppWithText(msg) {
+        const url = `https://wa.me/${waNumber}?text=${encodeURIComponent(msg)}`;
+        window.open(url, '_blank', 'noopener,noreferrer');
+      }
+
+      if (waBtn) waBtn.addEventListener('click', () => toggleWaPopup());
+      if (waLabel) waLabel.addEventListener('click', () => toggleWaPopup(true));
+      if (waClose) waClose.addEventListener('click', () => toggleWaPopup(false));
+
+      document.querySelectorAll('.wa-option-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const msg = btn.getAttribute('data-wa-msg');
+          if (msg) openWhatsAppWithText(msg);
+        });
+      });
+
+      if (waForm) {
+        waForm.addEventListener('submit', e => {
+          e.preventDefault();
+          const text = waInput ? waInput.value.trim() : '';
+          if (!text) return;
+          openWhatsAppWithText(text);
+          waInput.value = '';
+        });
+      }
+
+      // Sync Mobile Bottom Nav active item on scroll
+      const mbnItems = document.querySelectorAll('.mobile-bottom-nav .mbn-item');
+      const pageSections = document.querySelectorAll('main > section[id]');
+
+      function updateBottomNavActive() {
+        let current = 'home';
+        const scrollPos = window.pageYOffset || document.documentElement.scrollTop;
+        pageSections.forEach(sec => {
+          if (scrollPos >= sec.offsetTop - 240) {
+            const id = sec.getAttribute('id');
+            // Map experience section highlight to skills or keep matching item
+            if (id === 'experience') {
+              current = 'skills';
+            } else {
+              current = id;
+            }
+          }
+        });
+        mbnItems.forEach(item => {
+          item.classList.toggle('active', item.getAttribute('data-section') === current);
+        });
+      }
+
+      window.addEventListener('scroll', updateBottomNavActive, { passive: true });
+      updateBottomNavActive();
+    })();
   </script>
   <script src="tech-orb.js"></script>
   <script src="particles.js"></script>

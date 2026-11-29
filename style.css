@@ -2043,7 +2043,9 @@ footer {
     }
 
     .logo {
-        width: 18%
+        width: auto;
+        white-space: nowrap;
+        font-size: 1.9rem;
     }
 
 
@@ -3021,5 +3023,417 @@ a.contact-detail-value:hover {
 
     .contact-form-grid {
         grid-template-columns: 1fr;
+    }
+}
+
+/* Navbar spacing adjustment for "Abdul Bahad" logo + 6 tabs */
+.logo {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.navbar-tabs-ul {
+    gap: 52px;
+}
+
+/* Position Back-to-top above WhatsApp floating icon */
+#backtotopbutton {
+    bottom: 98px;
+    right: 29px;
+}
+
+/* Floating Left (Call) & Right (WhatsApp) Action Buttons */
+.floating-action-wrap {
+    position: fixed;
+    bottom: 24px;
+    z-index: 1200;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.floating-left {
+    left: 24px;
+}
+
+.floating-right {
+    right: 24px;
+}
+
+.floating-circle {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.floating-circle svg {
+    width: 26px;
+    height: 26px;
+}
+
+.floating-call-circle {
+    background: linear-gradient(135deg, #10b981, #059669);
+    box-shadow: 0 6px 22px rgba(16, 185, 129, 0.42);
+}
+
+.floating-whatsapp-circle {
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    box-shadow: 0 6px 22px rgba(37, 211, 102, 0.42);
+}
+
+.floating-circle::after {
+    content: "";
+    position: absolute;
+    inset: -5px;
+    border-radius: 50%;
+    border: 2px solid rgba(37, 211, 102, 0.45);
+    animation: floatingPulse 2.2s infinite ease-out;
+    pointer-events: none;
+}
+
+@keyframes floatingPulse {
+    0% {
+        transform: scale(0.95);
+        opacity: 0.75;
+    }
+    70% {
+        transform: scale(1.24);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1.24);
+        opacity: 0;
+    }
+}
+
+.floating-action-wrap:hover .floating-circle {
+    transform: translateY(-3px) scale(1.05);
+}
+
+.floating-pill-label {
+    background: #ffffff;
+    color: #065f46;
+    font-family: 'Fira Code', monospace;
+    font-size: 1.25rem;
+    font-weight: 700;
+    padding: 8px 14px;
+    border-radius: 999px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    white-space: nowrap;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.floating-pill-label:hover {
+    transform: translateY(-2px);
+}
+
+/* WhatsApp Support Chat Popup */
+.whatsapp-chat-popup {
+    position: fixed;
+    right: 24px;
+    bottom: 92px;
+    width: 340px;
+    max-width: calc(100vw - 32px);
+    background: #0f172a;
+    border: 1px solid rgba(37, 211, 102, 0.35);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    z-index: 1250;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(16px) scale(0.96);
+    transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease;
+}
+
+.whatsapp-chat-popup.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+}
+
+.wa-popup-header {
+    background: linear-gradient(135deg, #047857, #065f46);
+    padding: 16px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.wa-header-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.wa-header-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    background: #11111b;
+}
+
+.wa-header-name {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.wa-header-status {
+    font-size: 1.2rem;
+    color: #d1fae5;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 2px;
+}
+
+.wa-online-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #4ade80;
+    display: inline-block;
+}
+
+.wa-close-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease;
+}
+
+.wa-close-btn:hover {
+    background: rgba(255, 255, 255, 0.28);
+}
+
+.wa-popup-body {
+    background: #e6f4f1;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.wa-welcome-bubble {
+    background: #ffffff;
+    color: #1f2937;
+    font-size: 1.38rem;
+    line-height: 1.5;
+    padding: 12px 14px;
+    border-radius: 14px;
+    border-top-left-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.wa-time {
+    font-size: 1.1rem;
+    color: #6b7280;
+    align-self: flex-end;
+}
+
+.wa-quick-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.wa-option-btn {
+    width: 100%;
+    text-align: left;
+    background: #ffffff;
+    color: #065f46;
+    border: 1px solid #34d399;
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-size: 1.35rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.wa-option-btn:hover {
+    background: #ecfdf5;
+    transform: translateX(2px);
+}
+
+.wa-popup-footer {
+    background: #ffffff;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.wa-popup-footer input {
+    flex: 1;
+    border: 1.5px solid #34d399;
+    border-radius: 999px;
+    padding: 9px 14px;
+    font-size: 1.35rem;
+    color: #111827;
+    background: #f9fafb;
+    outline: none;
+    -webkit-user-select: text;
+    user-select: text;
+}
+
+.wa-send-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background: #25d366;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.wa-send-btn svg {
+    width: 18px;
+    height: 18px;
+}
+
+.wa-send-btn:hover {
+    background: #16a34a;
+    transform: scale(1.05);
+}
+
+/* Mobile Bottom Navigation Bar */
+.mobile-bottom-nav {
+    display: none;
+}
+
+@media screen and (max-width: 998px) {
+    .mobile-bottom-nav {
+        position: fixed;
+        bottom: 12px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: calc(100% - 24px);
+        max-width: 460px;
+        height: 64px;
+        background: rgba(15, 16, 28, 0.94);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 20px;
+        box-shadow: 0 10px 32px rgba(0, 0, 0, 0.55);
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        padding: 0 8px;
+        z-index: 1200;
+        overflow: hidden;
+    }
+
+    .mobile-bottom-nav::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background: linear-gradient(90deg, #0f62fe, #00f2fe, #a855f7, #0f62fe);
+    }
+
+    .mbn-item {
+        flex: 1;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        text-decoration: none;
+        color: #9ca3af;
+        font-family: 'Fira Code', monospace;
+        font-size: 1rem;
+        font-weight: 600;
+        letter-spacing: 0.4px;
+        transition: color 0.2s ease, transform 0.2s ease;
+    }
+
+    .mbn-item svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .mbn-item.active {
+        color: var(--color-light-purple);
+        transform: translateY(-1px);
+    }
+
+    /* Lift Call & WhatsApp buttons cleanly above bottom navigation bar */
+    .floating-action-wrap {
+        bottom: 86px;
+    }
+
+    .floating-left {
+        left: 14px;
+    }
+
+    .floating-right {
+        right: 14px;
+    }
+
+    .floating-circle {
+        width: 50px;
+        height: 50px;
+    }
+
+    .floating-circle svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .floating-pill-label {
+        font-size: 1.1rem;
+        padding: 6px 11px;
+    }
+
+    .whatsapp-chat-popup {
+        right: 14px;
+        bottom: 146px;
+    }
+
+    .footercontainer {
+        padding-bottom: 85px;
+    }
+}
+
+@media screen and (max-width: 420px) {
+    .floating-pill-label {
+        padding: 5px 9px;
+        font-size: 1rem;
     }
 }
